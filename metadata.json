@@ -1,0 +1,6 @@
+{
+  "name": "Sufiya AI",
+  "description": "Cyber-luxe AI companion assistant for Infinix GT 30 supporting Hindi, English, and Hinglish with voice interaction and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

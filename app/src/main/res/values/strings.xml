@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sufiya AI</string>
+    <string name="companion_tagline">Your Infinix GT Companion</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_hinglish">Hinglish</string>
+    <string name="chat_input_hint">Type a message or tap mic…</string>
+    <string name="status_online">Online • Listening</string>
+    <string name="status_thinking">Sufiya is thinking…</string>
+    <string name="status_speaking">Sufiya is speaking…</string>
+    <string name="clear_history">Clear History</string>
+    <string name="settings_title">Settings</string>
+</resources>
